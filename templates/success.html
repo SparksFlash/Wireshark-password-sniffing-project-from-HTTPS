@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Access Granted — Wireshark Lab</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="box">
+        <div class="ok">✓ ACCESS GRANTED</div>
+        <h1>Authentication Result</h1>
+        <p class="creds">Username: <code>{username}</code> &nbsp;•&nbsp; Password: <code>{password}</code></p>
+        <p style="color:#9fead7">{encryption_note}</p>
+        <p style="margin-top:18px"><a href="/">← Back to Lab</a></p>
+    </div>
+</body>
+
+</html>
+<script src="/static/js/bg.js" defer></script>
