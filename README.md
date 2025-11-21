@@ -1,4 +1,4 @@
-# Wireshark Security Lab — Premium Demo
+# Wireshark Security Lab — Demo
 
 This project is licensed under the MIT License — see `LICENSE`.
 
