@@ -6,7 +6,6 @@ import argparse
 import os
 import datetime
 
-# Load HTML templates from the `templates/` directory when available.
 def _load_template(name):
     base = os.path.dirname(__file__)
     path = os.path.join(base, 'templates', name)

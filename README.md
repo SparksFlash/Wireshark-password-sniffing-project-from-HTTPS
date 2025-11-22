@@ -64,6 +64,10 @@ python3 server.py
 # Open http://localhost:8000 in your browser
 ```
 
+![HTTP capture showing plain credentials](images/http.png)
+
+![HTTP mode screenshot](images/httpmode.png)
+
 ### HTTPS (TLS)
 This will generate `server_cert.pem` and `server_key.pem` automatically if they don't exist.
 
@@ -71,6 +75,10 @@ This will generate `server_cert.pem` and `server_key.pem` automatically if they 
 python3 server.py --secure
 # Open https://localhost:8000 and accept the self-signed certificate in your browser
 ```
+
+![HTTPS capture showing encrypted TLS records](images/https.png)
+
+![HTTPS mode screenshot](images/httpsmode.png)
 
 Default demo credentials (printed at startup): `admin / P@ssw0rd123!` — the login form is prefilled for convenience.
 
